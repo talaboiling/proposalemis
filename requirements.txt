@@ -1,0 +1,14 @@
+aiogram
+reportlab
+gspread
+oauth2client
+google-api-python-client
+python-dotenv
+pillow
+requests
+openpyxl
+python-telegram-bot==20.7
+google-auth==2.27.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+
